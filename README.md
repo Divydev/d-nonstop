@@ -1,6 +1,6 @@
 # D-Nonstop Arcade
 
-Public pages for D-Nonstop Arcade, a free Android app with 20 games. No ads, no sign-up, works offline.
+Public pages for D-Nonstop Arcade, a free Android app full of little games. No ads, no sign-up, works offline.
 
 - Become a tester: https://divydev.github.io/d-nonstop/
 - Message to share: https://divydev.github.io/d-nonstop/share.html
